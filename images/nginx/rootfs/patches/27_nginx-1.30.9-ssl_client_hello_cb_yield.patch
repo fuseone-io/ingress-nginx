@@ -1,5 +1,5 @@
 diff --git a/src/event/ngx_event_openssl.c b/src/event/ngx_event_openssl.c
-index d134f06..065aab2 100644
+index 5897119..df62700 100644
 --- a/src/event/ngx_event_openssl.c
 +++ b/src/event/ngx_event_openssl.c
 @@ -2321,6 +2321,9 @@ ngx_ssl_handshake(ngx_connection_t *c)

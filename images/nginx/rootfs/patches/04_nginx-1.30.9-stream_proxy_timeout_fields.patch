@@ -39,7 +39,7 @@ index dc05dc5..918fcc0 100644
 +
  #endif /* _NGX_STREAM_H_INCLUDED_ */
 diff --git a/src/stream/ngx_stream_proxy_module.c b/src/stream/ngx_stream_proxy_module.c
-index a82eb1d..890f6df 100644
+index b6a14a3..495e3f8 100644
 --- a/src/stream/ngx_stream_proxy_module.c
 +++ b/src/stream/ngx_stream_proxy_module.c
 @@ -414,6 +414,7 @@ ngx_stream_proxy_handler(ngx_stream_session_t *s)
@@ -145,7 +145,7 @@ index a82eb1d..890f6df 100644
          }
  
          pc->ssl->handler = ngx_stream_proxy_ssl_handshake;
-@@ -1537,6 +1555,7 @@ ngx_stream_proxy_process_connection(ngx_event_t *ev, ngx_uint_t from_upstream)
+@@ -1538,6 +1556,7 @@ ngx_stream_proxy_process_connection(ngx_event_t *ev, ngx_uint_t from_upstream)
      ngx_stream_session_t         *s;
      ngx_stream_upstream_t        *u;
      ngx_stream_proxy_srv_conf_t  *pscf;
@@ -153,7 +153,7 @@ index a82eb1d..890f6df 100644
  
      c = ev->data;
      s = c->data;
-@@ -1548,6 +1567,8 @@ ngx_stream_proxy_process_connection(ngx_event_t *ev, ngx_uint_t from_upstream)
+@@ -1549,6 +1568,8 @@ ngx_stream_proxy_process_connection(ngx_event_t *ev, ngx_uint_t from_upstream)
          return;
      }
  
@@ -162,7 +162,7 @@ index a82eb1d..890f6df 100644
      c = s->connection;
      pc = u->peer.connection;
  
-@@ -1567,7 +1588,7 @@ ngx_stream_proxy_process_connection(ngx_event_t *ev, ngx_uint_t from_upstream)
+@@ -1568,7 +1589,7 @@ ngx_stream_proxy_process_connection(ngx_event_t *ev, ngx_uint_t from_upstream)
                  }
  
                  if (u->connected && !c->read->delayed && !pc->read->delayed) {
@@ -171,7 +171,7 @@ index a82eb1d..890f6df 100644
                  }
  
                  return;
-@@ -1729,6 +1750,9 @@ ngx_stream_proxy_process(ngx_stream_session_t *s, ngx_uint_t from_upstream,
+@@ -1730,6 +1751,9 @@ ngx_stream_proxy_process(ngx_stream_session_t *s, ngx_uint_t from_upstream,
      ngx_log_handler_pt            handler;
      ngx_stream_upstream_t        *u;
      ngx_stream_proxy_srv_conf_t  *pscf;
@@ -181,7 +181,7 @@ index a82eb1d..890f6df 100644
  
      u = s->upstream;
  
-@@ -1920,7 +1944,7 @@ ngx_stream_proxy_process(ngx_stream_session_t *s, ngx_uint_t from_upstream,
+@@ -1921,7 +1945,7 @@ ngx_stream_proxy_process(ngx_stream_session_t *s, ngx_uint_t from_upstream,
          }
  
          if (!c->read->delayed && !pc->read->delayed) {
