@@ -508,7 +508,7 @@ index d1749f5..bc2e0a2 100644
      ngx_str_t *value);
  
 diff --git a/src/stream/ngx_stream_proxy_module.c b/src/stream/ngx_stream_proxy_module.c
-index 7a6bba0..779c75c 100644
+index b82ae19..a4d38d9 100644
 --- a/src/stream/ngx_stream_proxy_module.c
 +++ b/src/stream/ngx_stream_proxy_module.c
 @@ -30,7 +30,7 @@ typedef struct {
@@ -597,7 +597,7 @@ index 7a6bba0..779c75c 100644
      pc = u->peer.connection;
  
      size = p - buf;
-@@ -2244,7 +2252,7 @@ ngx_stream_proxy_create_srv_conf(ngx_conf_t *cf)
+@@ -2245,7 +2253,7 @@ ngx_stream_proxy_create_srv_conf(ngx_conf_t *cf)
      conf->responses = NGX_CONF_UNSET_UINT;
      conf->next_upstream_tries = NGX_CONF_UNSET_UINT;
      conf->next_upstream = NGX_CONF_UNSET;
@@ -606,7 +606,7 @@ index 7a6bba0..779c75c 100644
      conf->local = NGX_CONF_UNSET_PTR;
      conf->socket_keepalive = NGX_CONF_UNSET;
      conf->half_close = NGX_CONF_UNSET;
-@@ -2300,7 +2308,7 @@ ngx_stream_proxy_merge_srv_conf(ngx_conf_t *cf, void *parent, void *child)
+@@ -2301,7 +2309,7 @@ ngx_stream_proxy_merge_srv_conf(ngx_conf_t *cf, void *parent, void *child)
  
      ngx_conf_merge_value(conf->next_upstream, prev->next_upstream, 1);
  
